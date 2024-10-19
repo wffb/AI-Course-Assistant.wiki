@@ -34,18 +34,18 @@ Immersive and Innovative Teaching Technologies will enable an AI agent with suff
 
 ├── codes   
 
-│ ├──[unity_backend](https://github.com/feit-swen90014/TT-Quoll/tree/main/codes/unity_backend) Unity scripts
+│ ├──[unity_backend](https://github.com/wffb/AI-Course-Assistant/tree/main/codes/unity_backend) Unity scripts
 
-├── [docs](https://github.com/feit-swen90014/TT-Quoll/tree/main/docs) Documentation files
+├── [docs](https://github.com/wffb/AI-Course-Assistant/tree/main/docs) Documentation files
 
-│ ├── [Backlog](https://github.com/feit-swen90014/TT-Quoll/tree/main/docs/Backlog) Project Backlog
+│ ├── [Backlog](https://github.com/wffb/AI-Course-Assistant/tree/main/docs/Backlog) Project Backlog
 
-│ ├── [Design Concept](https://github.com/feit-swen90014/TT-Quoll/tree/main/docs/Design%20Concept) Design Concept
+│ ├── [Design Concept](https://github.com/wffb/AI-Course-Assistant/tree/main/docs/Design%20Concept) Design Concept
 
-│ ├── [Executable architecture](https://github.com/feit-swen90014/TT-Quoll/tree/main/docs/Executable%20architecture) Executable architecture
+│ ├── [Executable architecture](https://github.com/wffb/AI-Course-Assistant/tree/main/docs/Executable%20architecture) Executable architecture
 
-│ ├── [Meetings](https://github.com/feit-swen90014/TT-Quoll/tree/main/docs/Meetings) Meeting miniutes
+│ ├── [Meetings](https://github.com/wffb/AI-Course-Assistant/tree/main/docs/Meetings) Meeting miniutes
 
-│ ├── [Sprint 2](https://github.com/feit-swen90014/TT-Quoll/tree/main/docs/Spring2) Sprint 2 related 
+│ ├── [Sprint 2](https://github.com/wffb/AI-Course-Assistant/tree/main/docs/Spring2) Sprint 2 related 
 
-│ ├──[Sprint 1](https://github.com/feit-swen90014/TT-Quoll/tree/main/docs/Sprint1) Spirnt 1 relate
+│ ├──[Sprint 1](https://github.com/wffb/AI-Course-Assistant/tree/main/docs/Sprint1) Spirnt 1 relate
